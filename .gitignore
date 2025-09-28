@@ -1,0 +1,199 @@
+# Investment Advisor - AI-Powered Financial Planning
+# Comprehensive .gitignore for Python FastAPI + React application
+
+# Environment Variables
+# Backend .env contains sensitive data (database, API keys) - MUST be ignored
+backend/.env
+backend/.env.*
+backend/.env.local
+backend/.env.development.local
+backend/.env.test.local
+backend/.env.production.local
+
+# Frontend .env can be included in repo as it only contains backend URL
+# But ignore local overrides
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend\.env
+
+# Global env files (catch-all for any other .env files)
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# Python Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Node.js & NPM
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnp
+.pnp.js
+
+# React Build
+build/
+dist/
+.next/
+out/
+
+# React Testing
+coverage/
+.nyc_output
+
+# React Development
+.eslintcache
+
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9revisions/
+.sublime-*
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+Thumbs.db
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+dump.rdb
+
+# Docker
+.dockerignore
+Dockerfile
+docker-compose*.yml
+
+# Logs
+logs
+*.log
+pids
+*.pid
+*.seed
+*.pid.lock
+.grunt
+
+# Temporary Files
+tmp/
+temp/
+.tmp/
+.cache/
+
+# Archive Files
+*.zip
+*.tar.gz
+*.tar
+*.tgz
+*.rar
+
+# API Keys and Credentials (Extra Security)
+*key*.json
+*secret*
+*credential*
+*token*
+.aws/
+.ssh/
+
+# AI/ML Models (if any get added)
+*.pkl
+*.model
+*.h5
+*.pb
+models/
+
+# Local Development
+.chainlit/
+chainlit.md
+.streamlit/
+
+# Deployment
+.vercel
+.netlify
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# OS generated files
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Custom Application Specific
+# Add any project-specific files to ignore here
